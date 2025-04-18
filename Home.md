@@ -6,7 +6,7 @@ This Wiki provides technical documentation, design notes, and performance evalua
 ## 📘 Contents
 
 - [Architecture Overview](./Architecture-Overview)
-- [Append-Only Row Store](./Row-Storage)
+- [Multiversion In-Memory Table](./Row-Storage)
 - [Concurrency Control (MVTO)](./MVTO)
 - [Masstree Index](./Masstree)
 - [Logging and Recovery](./Logging-and-Recovery)
