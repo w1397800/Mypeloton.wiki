@@ -11,7 +11,7 @@ This Wiki provides technical documentation, design notes, and performance evalua
 - [Masstree Index](./Masstree)
 - [Logging and Recovery](./Logging-and-Recovery)
 - [Epoch-based GC](./Epoch-GC)
-- [Performance (TPC-C)](./TPC-C)
+- [Performance (TPC-C)](./TPC%E2%80%90C)
 - [How to Build and Run](./Build-and-Run)
 
 ---
